@@ -5,7 +5,7 @@
 .DS_Store
 /build
 /app/build
-/cleaner/build
+/cleaner
 /captures
 .externalNativeBuild
 .cxx

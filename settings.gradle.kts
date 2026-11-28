@@ -16,4 +16,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "HouseHunt"
 include(":app")
-include(":cleaner")
