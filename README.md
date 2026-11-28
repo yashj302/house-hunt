@@ -69,7 +69,9 @@ Install the debug package on a connected phone or emulator:
 gradlew.bat :cleaner:installDebug
 ```
 
-The APK is `cleaner/build/outputs/apk/debug/cleaner-debug.apk`. `local.properties` is machine-specific and is not in git. Android Studio writes it when you open the project.
+`local.properties` is machine-specific and is not in git. Android Studio writes it when you open the project.
+
+Installable builds are attached to [GitHub releases](https://github.com/yashj302/house-hunt/releases). The 1.0.0 package is signed with the debug key, so it updates a copy you installed from Android Studio.
 
 ## House Hunt
 
